@@ -1,0 +1,319 @@
+:root,
+[data-theme="pink"] {
+  --bg: #fdf8f6;
+  --bg-elevated: #fff5f5;
+  --surface: #fceef0;
+  --border: #e8c4c9;
+  --text: #8c5b4a;
+  --text-muted: #b07d6e;
+  --accent: #ff7aa2;
+  --accent-soft: rgba(255, 122, 162, 0.2);
+  --accent-shadow: rgba(255, 122, 162, 0.3);
+  --header-bg: var(--bg-elevated);
+  --header-text: var(--text);
+  --header-text-muted: var(--text-muted);
+  --header-text-active: var(--accent);
+  --header-border: var(--border);
+  --font-sans: 'Gaegu', 'Outfit', cursive, sans-serif;
+  --font-display: 'Gaegu', 'Playfair Display', cursive, serif;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 4px 20px rgba(140, 91, 74, 0.15);
+  --brown: #8c5b4a;
+}
+
+[data-theme="blue"] {
+  --bg-elevated: #f5f8fc;
+  --surface: #eef4fc;
+  --border: #c9d4e8;
+  --accent: #6b8cae;
+  --accent-soft: rgba(107, 140, 174, 0.2);
+  --accent-shadow: rgba(107, 140, 174, 0.3);
+}
+
+[data-theme="green"] {
+  --bg-elevated: #f5fcf8;
+  --surface: #eef8f4;
+  --border: #c9e8d4;
+  --accent: #6bae8c;
+  --accent-soft: rgba(107, 174, 140, 0.2);
+  --accent-shadow: rgba(107, 174, 140, 0.3);
+}
+
+[data-theme="orange"] {
+  --bg-elevated: #fff9f2;
+  --surface: #fff3e5;
+  --border: #e8c078;
+  --text: #6b5238;
+  --text-muted: #8a7048;
+  --accent: #ffc067;
+  --accent-soft: rgba(255, 192, 103, 0.25);
+  --accent-shadow: rgba(255, 192, 103, 0.35);
+}
+
+[data-theme="yellow"] {
+  --bg: #fcfce8;
+  --bg-elevated: #fffff5;
+  --surface: #fefee8;
+  --border: #a8a848;
+  --text: #3a3a18;
+  --text-muted: #4a4a28;
+  --accent: #fdfd96;
+  --accent-soft: rgba(253, 253, 150, 0.4);
+  --accent-shadow: rgba(253, 253, 150, 0.5);
+  --accent-active: #8c7a20;
+  --header-bg: #8c5b4a;
+  --header-text: #fff;
+  --header-text-muted: rgba(255, 255, 255, 0.9);
+  --header-text-active: #fdfd96;
+  --header-border: #7a4f3f;
+}
+
+[data-theme="yellow"] .pill.active,
+[data-theme="yellow"] .tab.active {
+  background: var(--accent-active, #8c7a20);
+  color: #fff;
+  border-color: var(--accent-active, #8c7a20);
+}
+
+[data-theme="yellow"] .picker-item.selected {
+  border-color: var(--accent-active, #8c7a20);
+  background: rgba(140, 122, 32, 0.25);
+  color: var(--text);
+}
+
+[data-theme="yellow"] button.btn-primary,
+[data-theme="yellow"] a.btn-primary {
+  background: var(--accent-active, #8c7a20);
+  color: #fff;
+}
+
+[data-theme="yellow"] button.btn-primary:hover,
+[data-theme="yellow"] a.btn-primary:hover {
+  background: var(--brown, #6d4a3a);
+  color: #fff;
+  filter: none;
+}
+
+[data-theme="yellow"] .btn-secondary:hover,
+[data-theme="yellow"] button.btn-secondary:hover {
+  border-color: var(--brown, #8c5b4a);
+  color: var(--brown, #8c5b4a);
+  background: rgba(140, 91, 74, 0.12);
+}
+
+[data-theme="yellow"] .btn-capture {
+  background: var(--brown, #8c5b4a);
+  color: #fff;
+}
+
+[data-theme="yellow"] .btn-capture:hover {
+  background: #6d4a3a;
+  color: #fff;
+}
+
+[data-theme="yellow"] .clothing-category {
+  color: var(--text, #3a3a18);
+}
+
+[data-theme="yellow"] .change-type-label {
+  color: var(--text-muted, #4a4a28);
+}
+
+[data-theme="yellow"] .clothing-status-badge.available {
+  background: rgba(255, 255, 255, 0.95);
+  color: #1a1a1a;
+}
+
+[data-theme="yellow"] .clothing-status-badge.for_sale {
+  background: #555;
+  color: #fff;
+}
+
+[data-theme="yellow"] .clothing-status-badge.sold {
+  background: #1a1a1a;
+  color: #fff;
+}
+
+/* Status filter pills (All, Available, For sale, Sold) and card status buttons - black & white in yellow theme */
+[data-theme="yellow"] .closet-page .status-pills .pill {
+  background: #f0f0f0;
+  color: #1a1a1a;
+  border-color: #ccc;
+}
+
+[data-theme="yellow"] .closet-page .status-pills .pill:hover,
+[data-theme="yellow"] .closet-page .status-pills .pill.active {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+}
+
+[data-theme="yellow"] .closet-page .menu-btn.pill {
+  background: #f0f0f0;
+  color: #1a1a1a;
+  border-color: #ccc;
+}
+
+[data-theme="yellow"] .closet-page .menu-btn.pill:hover,
+[data-theme="yellow"] .closet-page .menu-btn.pill.active {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+}
+
+[data-theme="yellow"] .btn-small {
+  background: var(--brown, #8c5b4a);
+  color: #fff;
+}
+
+[data-theme="yellow"] .btn-small:hover {
+  background: #6d4a3a;
+  color: #fff;
+}
+
+[data-theme="yellow"] .sell-page .section-title {
+  color: var(--brown, #8c5b4a);
+}
+
+[data-theme="yellow"] .sell-card-actions button.primary {
+  background: var(--brown, #8c5b4a);
+  color: #fff;
+}
+
+[data-theme="yellow"] .add-modal-pending-label {
+  color: var(--brown, #8c5b4a);
+}
+
+[data-theme="yellow"] .mixmatch-page .view-toggle button.active {
+  background: rgba(140, 91, 74, 0.25);
+  border-color: var(--brown, #8c5b4a);
+  color: var(--brown, #8c5b4a);
+}
+
+[data-theme="yellow"] .mixmatch-page .view-toggle button:hover {
+  border-color: var(--brown, #8c5b4a);
+  color: var(--brown, #8c5b4a);
+  background: rgba(140, 91, 74, 0.15);
+}
+
+[data-theme="yellow"] .mixmatch-page .pill:hover {
+  border-color: var(--brown, #8c5b4a);
+  color: var(--brown, #8c5b4a);
+  background: rgba(140, 91, 74, 0.15);
+}
+
+[data-theme="yellow"] .mixmatch-page .btn-random:hover {
+  border-color: var(--brown, #8c5b4a);
+  color: var(--brown, #8c5b4a);
+}
+
+[data-theme="yellow"] .mixmatch-page .picker-item:hover {
+  border-color: var(--brown, #8c5b4a);
+}
+
+/* Pills (category filters etc.) - brown hover in yellow theme; closet status pills keep black via rules above */
+[data-theme="yellow"] .closet-page .filter-pills .pill:hover {
+  border-color: var(--brown, #8c5b4a);
+  color: var(--brown, #8c5b4a);
+  background: rgba(140, 91, 74, 0.15);
+}
+
+[data-theme="yellow"] .btn-brown:hover,
+[data-theme="yellow"] a.btn-brown:hover {
+  background: #6d4a3a;
+  color: #fff;
+}
+
+[data-theme="yellow"] .clothing-card-fav.active,
+[data-theme="yellow"] .wishlist-card-fav.active,
+[data-theme="yellow"] .person-item-fav.active,
+[data-theme="yellow"] .favorite-item-unheart {
+  background: var(--accent, #fdfd96);
+  color: var(--brown, #8c5b4a);
+}
+
+[data-theme="purple"] {
+  --bg-elevated: #f8f5fc;
+  --surface: #f0eef8;
+  --border: #d4c9e8;
+  --accent: #9e7cb8;
+  --accent-soft: rgba(158, 124, 184, 0.2);
+  --accent-shadow: rgba(158, 124, 184, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
+
+.page-header { margin-bottom: 1rem; }
+.page-title { font-size: 1.5rem; font-weight: 600; }
+
+/* Required fields show asterisk */
+.field.field-required > span:first-of-type::after,
+label.field-required > span:first-of-type::after {
+  content: ' *';
+  color: var(--accent);
+}
+
+.card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  box-shadow: var(--shadow);
+}
+
+button.btn-primary, a.btn-primary {
+  color: #fff;
+}
+
+button.btn-brown, a.btn-brown {
+  background: var(--brown);
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+}
+button.btn-brown:hover, a.btn-brown:hover {
+  filter: brightness(1.1);
+}
