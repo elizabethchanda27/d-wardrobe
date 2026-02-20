@@ -477,13 +477,15 @@ function ClothingCard({
       <div className="clothing-card-image">
         <img src={item.imageData} alt="" />
         <button type="button" className={`clothing-card-fav ${item.isFavorite ? 'active' : ''}`} onClick={(e) => { e.stopPropagation(); onToggleFavorite(); }} aria-label={item.isFavorite ? 'Remove from favorites' : 'Add to favorites'}>♥</button>
-        <span className={`clothing-status-badge ${status}`}>
-          {status === 'available' ? 'Available' : status === 'for_sale' ? 'For sale' : 'Sold'}
-        </span>
       </div>
       <div className="clothing-card-meta">
+        <div className="clothing-category-row">
+          <span className="clothing-category">{item.category}</span>
+          <span className={`clothing-status-badge ${status}`}>
+            {status === 'available' ? 'Available' : status === 'for_sale' ? 'For sale' : 'Sold'}
+          </span>
+        </div>
         {(item.name || item.note) && <span className="clothing-name">{item.name || item.note}</span>}
-        <span className="clothing-category">{item.category}</span>
         {(item.whereFrom || item.price) && <span className="clothing-detail">{[item.whereFrom, item.price].filter(Boolean).join(' · ')}</span>}
         {item.sizes && <span className="clothing-sizes">Size: {item.sizes}</span>}
         {item.importantInfo && <span className="clothing-important">{item.importantInfo}</span>}
@@ -511,13 +513,14 @@ function ClothingCard({
         .clothing-card { position: relative; overflow: visible; }
         .clothing-card-image { aspect-ratio: 1; background: var(--surface); border-radius: var(--radius-sm); overflow: hidden; position: relative; }
         .clothing-card-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .clothing-status-badge { position: absolute; top: 0.4rem; left: 0.4rem; padding: 0.2rem 0.5rem; border-radius: 6px; font-size: 0.7rem; font-weight: 500; }
+        .clothing-card-meta { padding: 0.5rem 0 0; font-size: 0.8rem; }
+        .clothing-category-row { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.2rem; }
+        .clothing-category { color: var(--accent); font-weight: 500; }
+        .clothing-status-badge { padding: 0.2rem 0.5rem; border-radius: 6px; font-size: 0.7rem; font-weight: 500; flex-shrink: 0; }
         .clothing-status-badge.available { background: var(--accent-soft); color: var(--accent); }
         .clothing-status-badge.for_sale { background: rgba(100, 140, 80, 0.4); color: #1e4a1e; }
         .clothing-status-badge.sold { background: rgba(80, 80, 80, 0.6); color: #1a1a1a; }
-        .clothing-card-meta { padding: 0.5rem 0 0; font-size: 0.8rem; }
         .clothing-name { font-weight: 500; color: var(--text); display: block; margin-bottom: 0.15rem; }
-        .clothing-category { color: var(--accent); font-weight: 500; }
         .clothing-detail { font-size: 0.75rem; color: var(--text-muted); display: block; }
         .clothing-sizes { font-size: 0.75rem; color: var(--text-muted); display: block; }
         .clothing-important { font-size: 0.75rem; color: var(--text); display: block; font-style: italic; }
